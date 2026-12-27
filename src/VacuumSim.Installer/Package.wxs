@@ -1,0 +1,29 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+  <!-- UpgradeCode identifies the product across versions and must never change. -->
+  <Package Name="Vacuum Simulator" Manufacturer="Israel DiPeri" Version="$(ProductVersion)"
+           UpgradeCode="D54759EC-2E57-4368-B9AB-7D0ECE5C977A" Scope="perMachine">
+
+    <MajorUpgrade DowngradeErrorMessage="A newer version of [ProductName] is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
+    <WixVariable Id="WixUILicenseRtf" Value="License.rtf" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="Vacuum Simulator" />
+    </StandardDirectory>
+
+    <Feature Id="Main" Title="Vacuum Simulator">
+      <Files Directory="INSTALLFOLDER" Include="$(AppPublishDir)**">
+        <Exclude Files="$(AppPublishDir)VacuumSim.App.exe" />
+      </Files>
+      <!-- Listed separately to carry the Start menu shortcut. -->
+      <Component Directory="INSTALLFOLDER">
+        <File Id="AppExe" Source="$(AppPublishDir)VacuumSim.App.exe" KeyPath="yes">
+          <Shortcut Id="StartMenu" Name="Vacuum Simulator" Description="Simulate and operate a vacuum system"
+                    Directory="ProgramMenuFolder" WorkingDirectory="INSTALLFOLDER" Advertise="yes" />
+        </File>
+      </Component>
+    </Feature>
+  </Package>
+</Wix>

@@ -1,0 +1,21 @@
+<Project Sdk="WixToolset.Sdk/5.0.2">
+
+  <PropertyGroup>
+    <OutputName>VacuumSimulator</OutputName>
+    <Platform>x64</Platform>
+    <Platforms>x64</Platforms>
+    <AppPublishDir>$(MSBuildProjectDirectory)\obj\publish\</AppPublishDir>
+    <DefineConstants>$(DefineConstants);ProductVersion=$(Version);AppPublishDir=$(AppPublishDir)</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="WixToolset.UI.wixext" Version="5.0.2" />
+  </ItemGroup>
+
+  <!-- Emptied first, so files dropped from the application do not linger in the installer. -->
+  <Target Name="PublishApplication" BeforeTargets="BeforeBuild">
+    <RemoveDir Directories="$(AppPublishDir)" />
+    <Exec Command="dotnet publish &quot;$(MSBuildProjectDirectory)\..\VacuumSim.App\VacuumSim.App.csproj&quot; -c Release -r win-x64 --self-contained true -p:Platform=AnyCPU -p:DebugType=none -p:SatelliteResourceLanguages=en -o &quot;$(AppPublishDir.TrimEnd('\'))&quot;" />
+  </Target>
+
+</Project>

@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VacuumSim.Core.Tests", "tes
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VacuumSim.App.Tests", "tests\VacuumSim.App.Tests\VacuumSim.App.Tests.csproj", "{C9082168-EEAF-41AA-92FB-C7000309C411}"
 EndProject
+Project("{930C7802-8A8C-48F9-8165-68863BCCD9DD}") = "VacuumSim.Installer", "src\VacuumSim.Installer\VacuumSim.Installer.wixproj", "{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,6 +25,15 @@ Global
 		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C}.Debug|x64.ActiveCfg = Debug|x64
+		{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C}.Debug|x86.ActiveCfg = Debug|x64
+		{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C}.Release|Any CPU.ActiveCfg = Release|x64
+		{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C}.Release|Any CPU.Build.0 = Release|x64
+		{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C}.Release|x64.ActiveCfg = Release|x64
+		{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C}.Release|x64.Build.0 = Release|x64
+		{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C}.Release|x86.ActiveCfg = Release|x64
+		{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C}.Release|x86.Build.0 = Release|x64
 		{D5C27D0D-456B-46D1-8828-2F9F2B32E683}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{D5C27D0D-456B-46D1-8828-2F9F2B32E683}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D5C27D0D-456B-46D1-8828-2F9F2B32E683}.Debug|x64.ActiveCfg = Debug|Any CPU
@@ -80,5 +91,6 @@ Global
 		{1250290D-0B06-4601-A936-03683CBE18B5} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{4DD2DB44-EB39-4D5F-8988-B861137F59A8} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{C9082168-EEAF-41AA-92FB-C7000309C411} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{B0133100-0A00-4F4C-B88B-2BC3C1E3C48C} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 	EndGlobalSection
 EndGlobal

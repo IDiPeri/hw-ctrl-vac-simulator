@@ -3,7 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:sys="clr-namespace:System;assembly=System.Runtime"
         xmlns:v="clr-namespace:VacuumSim.App.Views"
-        Title="{Binding Title, StringFormat={}{0} – Vacuum Simulator}" Width="1320" Height="960" MinWidth="820" MinHeight="480"
+        Title="{Binding Title, StringFormat={}{0} – Vacuum Simulator}" Width="1320" Height="800" MinWidth="820" MinHeight="480"
         Background="{StaticResource Canvas.Bg}" Foreground="{StaticResource Text}" FontFamily="Segoe UI" FontSize="13"
         WindowStartupLocation="CenterScreen">
     <Window.Resources><BooleanToVisibilityConverter x:Key="Vis"/></Window.Resources>

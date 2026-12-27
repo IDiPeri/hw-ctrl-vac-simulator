@@ -8,12 +8,24 @@ simulation is a separate library with no UI, so it can stand in for hardware in 
 | --- | --- |
 | `src/VacuumSim.Core` | Definitions, JSON files, IO bus, simulator, IO logs. .NET 8, no dependencies |
 | `src/VacuumSim.App` | WPF application (MVVM, CommunityToolkit.Mvvm) |
+| `src/VacuumSim.Installer` | WiX 5 installer (MSI) |
 | `tests/*` | Tests for both |
 
 ```powershell
 dotnet run --project src/VacuumSim.App
 dotnet test
 ```
+
+## Building the installer
+
+```powershell
+dotnet build src/VacuumSim.Installer -c Release
+```
+
+This publishes the application and writes `src/VacuumSim.Installer/bin/x64/Release/VacuumSimulator.msi`. The MSI is 64-bit,
+installs for all users and includes the .NET runtime. Raise `Version` in `Directory.Build.props` for each release so that
+it upgrades the installed one. Uninstalling leaves `%ProgramData%\VacuumSimulator` in place. A Debug build of the solution
+skips the installer. To open the project in Visual Studio, install the HeatWave extension.
 
 ## Using the application
 

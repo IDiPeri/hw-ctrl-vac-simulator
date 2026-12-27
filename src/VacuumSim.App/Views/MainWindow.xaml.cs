@@ -15,6 +15,9 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+        // Display scaling can leave less room than the default size needs.
+        Width = Math.Min(Width, SystemParameters.WorkArea.Width);
+        Height = Math.Min(Height, SystemParameters.WorkArea.Height);
         WindowTheme.UseDarkTitleBar(this);
         _timer.Tick += (_, _) => { var elapsed = _clock.Elapsed; _clock.Restart(); Model.Tick(elapsed); };
         Loaded += (_, _) => _timer.Start();

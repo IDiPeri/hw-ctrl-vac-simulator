@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Shared by the application and its installer. -->
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
