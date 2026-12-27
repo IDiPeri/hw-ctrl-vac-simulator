@@ -6,6 +6,10 @@
     <MajorUpgrade DowngradeErrorMessage="A newer version of [ProductName] is already installed." />
     <MediaTemplate EmbedCab="yes" />
 
+    <!-- Windows Installer requires a shortcut's icon id to end like its target. -->
+    <Icon Id="AppIcon.exe" SourceFile="..\VacuumSim.App\Assets\App.ico" />
+    <Property Id="ARPPRODUCTICON" Value="AppIcon.exe" />
+
     <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
     <WixVariable Id="WixUILicenseRtf" Value="License.rtf" />
 
@@ -21,7 +25,7 @@
       <Component Directory="INSTALLFOLDER">
         <File Id="AppExe" Source="$(AppPublishDir)VacuumSim.App.exe" KeyPath="yes">
           <Shortcut Id="StartMenu" Name="Vacuum Simulator" Description="Simulate and operate a vacuum system"
-                    Directory="ProgramMenuFolder" WorkingDirectory="INSTALLFOLDER" Advertise="yes" />
+                    Directory="ProgramMenuFolder" WorkingDirectory="INSTALLFOLDER" Icon="AppIcon.exe" Advertise="yes" />
         </File>
       </Component>
     </Feature>
