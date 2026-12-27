@@ -16,6 +16,8 @@ dotnet run --project src/VacuumSim.App
 dotnet test
 ```
 
+User documentation: [user guide](docs/user-guide.md), [components](docs/components.md) and [data files](docs/data-files.md).
+
 ## Building the installer
 
 ```powershell

@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1364 1064" width="1364" height="1064" role="img" aria-labelledby="t d">
+<title id="t">System definition schema</title>
+<desc id="d">A system contains sources, volumes, connections and pumps. Connections and pumps refer to volumes and sources by id. Volumes may have outgassing and a gauge, connections a valve, and pumps IO points.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#8fa3c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#f5b83d"/></marker></defs>
+<rect width="1364" height="1064" rx="10" fill="#14171c"/>
+<path d="M330,33 H366" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M450,33 H486" stroke="#f5b83d" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<path d="M244,203 H302 V85 H328" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M244,225 H290 V287 H328" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M244,247 H278 V577 H328" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M244,269 H266 V1040 H655 V709 H688" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M620,485 H668 V85 H688" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M620,507 H680 V251 H688" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M620,819 H668 V495 H688" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M980,591 H1015.0 V495 H1048" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M980,1003 H1015.0 V873 H1048" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M980,137 L1015,137 L1015,129 L1048,129" fill="none" stroke="#f5b83d" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<path d="M330,687 L314,687 L314,353 L328,353" fill="none" stroke="#f5b83d" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<path d="M330,709 L314,709 L314,129 L328,129" fill="none" stroke="#f5b83d" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<path d="M690,805 L640,805 L640,353 L622,353" fill="none" stroke="#f5b83d" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<path d="M690,827 L640,827 L640,129 L622,129" fill="none" stroke="#f5b83d" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<text x="24" y="38" font-size="17" fill="#e6e9ee" text-anchor="start" font-weight="600" font-family="Consolas,Menlo,monospace">Systems\*.json</text>
+<text x="376" y="37" font-size="12" fill="#9ba5b4" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">contains</text>
+<text x="496" y="37" font-size="12" fill="#9ba5b4" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">refers to, by id or tag</text>
+<text x="650" y="38" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="662" y="37" font-size="12" fill="#9ba5b4" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">required</text>
+<rect x="24" y="70" width="220" height="214" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M24,100 V76 a6,6 0 0 1 6,-6 H238 a6,6 0 0 1 6,6 V100 Z" fill="#2563c9"/>
+<text x="34" y="90" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">System</text>
+<text x="34" y="119" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">schemaVersion</text>
+<text x="125.7" y="119" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="234" y="119" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">1</text>
+<text x="34" y="141" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">name</text>
+<text x="234" y="141" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="34" y="163" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">description</text>
+<text x="234" y="163" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="34" y="185" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">defaultTemperatureC</text>
+<text x="234" y="185" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">°C</text>
+<text x="34" y="207" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">sources</text>
+<text x="234" y="207" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">list</text>
+<text x="34" y="229" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">volumes</text>
+<text x="234" y="229" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">list</text>
+<text x="34" y="251" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">connections</text>
+<text x="234" y="251" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">list</text>
+<text x="34" y="273" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">pumps</text>
+<text x="234" y="273" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">list</text>
+<rect x="330" y="70" width="290" height="184" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M330,114 V76 a6,6 0 0 1 6,-6 H614 a6,6 0 0 1 6,6 V114 Z" fill="#1f6b4c"/>
+<text x="340" y="90" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Source</text>
+<text x="340" y="106" font-size="11" fill="#d5dbe5" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">constant pressure: the room or a gas supply</text>
+<text x="340" y="133" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">id</text>
+<text x="355.8" y="133" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="610" y="133" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="340" y="155" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">name</text>
+<text x="610" y="155" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="340" y="177" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">kind</text>
+<text x="610" y="177" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">atmosphere | gas</text>
+<text x="340" y="199" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">gas</text>
+<text x="610" y="199" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="340" y="221" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">pressureTorr</text>
+<text x="610" y="221" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Torr</text>
+<text x="340" y="243" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">layout</text>
+<text x="610" y="243" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Layout</text>
+<rect x="330" y="272" width="290" height="272" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M330,316 V278 a6,6 0 0 1 6,-6 H614 a6,6 0 0 1 6,6 V316 Z" fill="#1f6b4c"/>
+<text x="340" y="292" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Volume</text>
+<text x="340" y="308" font-size="11" fill="#d5dbe5" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">holds gas; its pressure is simulated</text>
+<text x="340" y="335" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">type</text>
+<text x="369.6" y="335" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="610" y="335" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">vessel | manifold</text>
+<text x="340" y="357" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">id</text>
+<text x="355.8" y="357" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="610" y="357" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="340" y="379" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">name</text>
+<text x="610" y="379" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="340" y="401" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">volumeLiters</text>
+<text x="610" y="401" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">L</text>
+<text x="340" y="423" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">surfaceAreaCm2</text>
+<text x="610" y="423" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">cm²</text>
+<text x="340" y="445" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">temperatureC</text>
+<text x="610" y="445" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">°C</text>
+<text x="340" y="467" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">initialPressureTorr</text>
+<text x="610" y="467" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Torr</text>
+<text x="340" y="489" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">outgas</text>
+<text x="383.4" y="489" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="610" y="489" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Outgas</text>
+<text x="340" y="511" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">gauge</text>
+<text x="610" y="511" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Gauge</text>
+<text x="340" y="533" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">layout</text>
+<text x="610" y="533" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Layout</text>
+<rect x="330" y="562" width="290" height="294" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M330,606 V568 a6,6 0 0 1 6,-6 H614 a6,6 0 0 1 6,6 V606 Z" fill="#1f6b4c"/>
+<text x="340" y="582" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Connection</text>
+<text x="340" y="598" font-size="11" fill="#d5dbe5" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">needs a diameter, or both slot sizes</text>
+<text x="340" y="625" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">type</text>
+<text x="369.6" y="625" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="610" y="625" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">tube | directValve</text>
+<text x="340" y="647" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">id</text>
+<text x="355.8" y="647" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="610" y="647" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="340" y="669" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">name</text>
+<text x="610" y="669" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="340" y="691" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">from</text>
+<text x="369.6" y="691" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="610" y="691" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">volume or source id</text>
+<text x="340" y="713" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">to</text>
+<text x="355.8" y="713" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="610" y="713" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">volume or source id</text>
+<text x="340" y="735" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">diameterCm</text>
+<text x="610" y="735" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">cm (round)</text>
+<text x="340" y="757" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">slotWidthCm</text>
+<text x="610" y="757" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">cm (slot)</text>
+<text x="340" y="779" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">slotHeightCm</text>
+<text x="610" y="779" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">cm (slot)</text>
+<text x="340" y="801" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">lengthCm</text>
+<text x="610" y="801" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">cm (tube only)</text>
+<text x="340" y="823" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">valve</text>
+<text x="610" y="823" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Valve</text>
+<text x="340" y="845" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">layout</text>
+<text x="610" y="845" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Layout</text>
+<rect x="690" y="694" width="290" height="346" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M690,724 V700 a6,6 0 0 1 6,-6 H974 a6,6 0 0 1 6,6 V724 Z" fill="#1f6b4c"/>
+<text x="700" y="714" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Pump</text>
+<text x="700" y="743" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">type</text>
+<text x="729.6" y="743" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="970" y="743" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">rough | turbo</text>
+<text x="700" y="765" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">id</text>
+<text x="715.8" y="765" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="970" y="765" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="700" y="787" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">name</text>
+<text x="970" y="787" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="700" y="809" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">inlet</text>
+<text x="736.5" y="809" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="970" y="809" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">volume id</text>
+<text x="700" y="831" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">exhaust</text>
+<text x="750.3" y="831" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="970" y="831" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">volume or source id</text>
+<text x="700" y="853" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">speedLitersPerSecond</text>
+<text x="970" y="853" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">L/s</text>
+<text x="700" y="875" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">spinUpSeconds</text>
+<text x="970" y="875" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">s</text>
+<text x="700" y="897" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">spinDownSeconds</text>
+<text x="970" y="897" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">s</text>
+<text x="700" y="919" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">initiallyOn</text>
+<text x="970" y="919" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">true | false</text>
+<text x="700" y="941" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">ultimatePressureTorr</text>
+<text x="970" y="941" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">rough only</text>
+<text x="700" y="963" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">compressionRatio</text>
+<text x="970" y="963" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">turbo only</text>
+<text x="700" y="985" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">maxForelinePressureTorr</text>
+<text x="970" y="985" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">turbo only</text>
+<text x="700" y="1007" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">io</text>
+<text x="715.8" y="1007" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="970" y="1007" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Pump IO</text>
+<text x="700" y="1029" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">layout</text>
+<text x="970" y="1029" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Layout</text>
+<rect x="1050" y="858" width="290" height="126" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M1050,888 V864 a6,6 0 0 1 6,-6 H1334 a6,6 0 0 1 6,6 V888 Z" fill="#7a5414"/>
+<text x="1060" y="878" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Pump IO</text>
+<text x="1060" y="907" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">run</text>
+<text x="1082.7" y="907" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="1330" y="907" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO point, command</text>
+<text x="1060" y="929" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">ready</text>
+<text x="1330" y="929" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO point, readback</text>
+<text x="1060" y="951" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">gettingToSpeed</text>
+<text x="1330" y="951" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO point, readback</text>
+<text x="1060" y="973" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">braking</text>
+<text x="1330" y="973" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO point, readback</text>
+<rect x="690" y="70" width="290" height="126" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M690,100 V76 a6,6 0 0 1 6,-6 H974 a6,6 0 0 1 6,6 V100 Z" fill="#3b4557"/>
+<text x="700" y="90" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Outgas</text>
+<text x="700" y="119" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">mode</text>
+<text x="970" y="119" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">material | explicit</text>
+<text x="700" y="141" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">material</text>
+<text x="970" y="141" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">material id</text>
+<text x="700" y="163" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">condition</text>
+<text x="970" y="163" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">unbaked | baked</text>
+<text x="700" y="185" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">rateTorrLitersPerSecondCm2</text>
+<text x="970" y="185" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">explicit</text>
+<rect x="690" y="236" width="290" height="126" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M690,266 V242 a6,6 0 0 1 6,-6 H974 a6,6 0 0 1 6,6 V266 Z" fill="#3b4557"/>
+<text x="700" y="256" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Gauge</text>
+<text x="700" y="285" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">pressure</text>
+<text x="757.2" y="285" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="970" y="285" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO point, readback</text>
+<text x="700" y="307" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">rangeMinTorr</text>
+<text x="970" y="307" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Torr</text>
+<text x="700" y="329" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">rangeMaxTorr</text>
+<text x="970" y="329" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Torr</text>
+<text x="700" y="351" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">unpluggedThresholdTorr</text>
+<text x="970" y="351" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Torr</text>
+<rect x="690" y="480" width="290" height="126" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M690,510 V486 a6,6 0 0 1 6,-6 H974 a6,6 0 0 1 6,6 V510 Z" fill="#3b4557"/>
+<text x="700" y="500" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Valve</text>
+<text x="700" y="529" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">kind</text>
+<text x="970" y="529" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">valve | gate | door</text>
+<text x="700" y="551" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">travelTimeSeconds</text>
+<text x="970" y="551" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">s</text>
+<text x="700" y="573" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">initiallyOpen</text>
+<text x="970" y="573" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">true | false</text>
+<text x="700" y="595" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">io</text>
+<text x="715.8" y="595" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="970" y="595" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Valve IO</text>
+<rect x="1050" y="480" width="290" height="126" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M1050,510 V486 a6,6 0 0 1 6,-6 H1334 a6,6 0 0 1 6,6 V510 Z" fill="#7a5414"/>
+<text x="1060" y="500" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Valve IO</text>
+<text x="1060" y="529" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">open</text>
+<text x="1089.6" y="529" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="1330" y="529" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO point, command</text>
+<text x="1060" y="551" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">close</text>
+<text x="1330" y="551" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO point, command</text>
+<text x="1060" y="573" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">openedSensor</text>
+<text x="1330" y="573" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO point, readback</text>
+<text x="1060" y="595" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">closedSensor</text>
+<text x="1330" y="595" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO point, readback</text>
+<rect x="1050" y="70" width="290" height="140" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M1050,114 V76 a6,6 0 0 1 6,-6 H1334 a6,6 0 0 1 6,6 V114 Z" fill="#6b3f8f"/>
+<text x="1060" y="90" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Material</text>
+<text x="1060" y="106" font-size="11" fill="#d5dbe5" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">in Materials.json</text>
+<text x="1060" y="133" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">id</text>
+<text x="1075.8" y="133" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="1330" y="133" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="1060" y="155" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">name</text>
+<text x="1330" y="155" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text</text>
+<text x="1060" y="177" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">unbakedRate</text>
+<text x="1330" y="177" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Torr·L/s/cm²</text>
+<text x="1060" y="199" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">bakedRate</text>
+<text x="1330" y="199" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Torr·L/s/cm²</text>
+<rect x="1050" y="250" width="290" height="60" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M1050,280 V256 a6,6 0 0 1 6,-6 H1334 a6,6 0 0 1 6,6 V280 Z" fill="#7a5414"/>
+<text x="1060" y="270" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO point</text>
+<text x="1060" y="299" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">tag</text>
+<text x="1082.7" y="299" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="1330" y="299" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">text, unique</text>
+<rect x="1050" y="330" width="290" height="104" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M1050,360 V336 a6,6 0 0 1 6,-6 H1334 a6,6 0 0 1 6,6 V360 Z" fill="#3b4557"/>
+<text x="1060" y="350" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Layout</text>
+<text x="1060" y="379" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">x, y</text>
+<text x="1330" y="379" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">centre on the canvas</text>
+<text x="1060" y="401" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">width, height</text>
+<text x="1330" y="401" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">fixed drawn size</text>
+<text x="1060" y="423" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">aspectRatio</text>
+<text x="1330" y="423" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">width / height</text>
+</svg>

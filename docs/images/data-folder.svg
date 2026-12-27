@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-labelledby="t d">
+<title id="t">Files in the data folder</title>
+<desc id="d">Materials.json is used by the system files in Systems. Each simulation run of a system writes one log in Logs, which holds a full copy of that system.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#8fa3c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#f5b83d"/></marker></defs>
+<rect width="1000" height="430" rx="10" fill="#14171c"/>
+<path d="M515,250 L515,125 L316,125" fill="none" stroke="#f5b83d" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<path d="M169,250 L169,176" fill="none" stroke="#f5b83d" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<path d="M640,295 H680.0 V295 H718" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M169,356 V398 H848 V376" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="24" y="36" font-size="17" fill="#e6e9ee" text-anchor="start" font-weight="600" font-family="Consolas,Menlo,monospace">%ProgramData%\VacuumSimulator</text>
+<rect x="24" y="70" width="290" height="104" rx="6" fill="#1c2027" stroke="#4a5362"/><path d="M24,102 V76 a6,6 0 0 1 6,-6 H308 a6,6 0 0 1 6,6 V102 Z" fill="#6b3f8f"/>
+<text x="36" y="91" font-size="13.5" fill="#fff" text-anchor="start" font-weight="600" font-family="Consolas,Menlo,monospace">Materials.json</text>
+<text x="36" y="124" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Outgassing rates for wall materials</text>
+<text x="36" y="144" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Shared by every system</text>
+<text x="36" y="164" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Created on first run; edit by hand</text>
+<rect x="24" y="250" width="290" height="104" rx="6" fill="#1c2027" stroke="#4a5362"/><path d="M24,282 V256 a6,6 0 0 1 6,-6 H308 a6,6 0 0 1 6,6 V282 Z" fill="#2563c9"/>
+<text x="36" y="271" font-size="13.5" fill="#fff" text-anchor="start" font-weight="600" font-family="Consolas,Menlo,monospace">Systems\DefaultSystem.json</text>
+<text x="36" y="304" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">The system opened at startup</text>
+<text x="36" y="324" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Created again if it is missing</text>
+<text x="36" y="344" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Edit in the app or by hand</text>
+<rect x="390" y="250" width="250" height="84" rx="6" fill="#1c2027" stroke="#4a5362"/><path d="M390,282 V256 a6,6 0 0 1 6,-6 H634 a6,6 0 0 1 6,6 V282 Z" fill="#2563c9"/>
+<text x="402" y="271" font-size="13.5" fill="#fff" text-anchor="start" font-weight="600" font-family="Consolas,Menlo,monospace">Systems\*.json</text>
+<text x="402" y="304" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Systems you save</text>
+<text x="402" y="324" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Same format as the default</text>
+<rect x="720" y="250" width="256" height="124" rx="6" fill="#1c2027" stroke="#4a5362"/><path d="M720,282 V256 a6,6 0 0 1 6,-6 H970 a6,6 0 0 1 6,6 V282 Z" fill="#7a5414"/>
+<text x="732" y="271" font-size="13.5" fill="#fff" text-anchor="start" font-weight="600" font-family="Consolas,Menlo,monospace">Logs\*.jsonl</text>
+<text x="732" y="304" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">One recording per simulation run</text>
+<text x="732" y="324" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Contains a copy of the system</text>
+<text x="732" y="344" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Written by the app; do not edit</text>
+<text x="732" y="364" font-size="12.5" fill="#c6cdd8" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Delete old ones when you like</text>
+<text x="525" y="190" font-size="12" fill="#f5b83d" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">material ids</text>
+<text x="179" y="215" font-size="12" fill="#f5b83d" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">material ids</text>
+<text x="680" y="286" font-size="12" fill="#8fa3c0" text-anchor="middle" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Start</text>
+<text x="500" y="391" font-size="12" fill="#8fa3c0" text-anchor="middle" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">Start</text>
+</svg>

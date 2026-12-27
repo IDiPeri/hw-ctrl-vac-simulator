@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" role="img" aria-labelledby="t d">
+<title id="t">IO log schema</title>
+<desc id="d">The first line is a header that contains the system. The next lines give every IO point at time zero, then one line per change, and a closing line marks the end time.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#8fa3c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#f5b83d"/></marker></defs>
+<rect width="1000" height="440" rx="10" fill="#14171c"/>
+<path d="M524,91 H562.0 V79 H598" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M524,176 H570 V249 H598" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M524,289 H570 V249 H598" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M524,383 H570 V249 H598" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="24" y="38" font-size="17" fill="#e6e9ee" text-anchor="start" font-weight="600" font-family="Consolas,Menlo,monospace">Logs\*.jsonl</text>
+<text x="170" y="38" font-size="13" fill="#9ba5b4" text-anchor="start" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">one JSON object per line, in time order</text>
+<rect x="24" y="64" width="500" height="54" rx="4" fill="#1c2027" stroke="#4a5362"/><rect x="24" y="64" width="6" height="54" fill="#2563c9"/>
+<text x="42" y="84" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Line 1: header</text>
+<text x="42" y="106" font-size="12" fill="#9fc1ea" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">{&quot;format&quot;:&quot;vacuum-io-log&quot;,&quot;logVersion&quot;:1, …}</text>
+<rect x="24" y="130" width="500" height="92" rx="4" fill="#1c2027" stroke="#4a5362"/><rect x="24" y="130" width="6" height="92" fill="#7a5414"/>
+<text x="42" y="150" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Every IO point at the start</text>
+<text x="42" y="172" font-size="12" fill="#9fc1ea" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">{&quot;t&quot;:0,&quot;tag&quot;:&quot;Door.Open&quot;,&quot;v&quot;:0}</text>
+<text x="42" y="190" font-size="12" fill="#9fc1ea" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">{&quot;t&quot;:0,&quot;tag&quot;:&quot;Door.IsClosed&quot;,&quot;v&quot;:1}</text>
+<text x="42" y="208" font-size="12" fill="#9fc1ea" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">…</text>
+<rect x="24" y="234" width="500" height="110" rx="4" fill="#1c2027" stroke="#4a5362"/><rect x="24" y="234" width="6" height="110" fill="#7a5414"/>
+<text x="42" y="254" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">One line per change</text>
+<text x="42" y="276" font-size="12" fill="#9fc1ea" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">{&quot;t&quot;:12.34,&quot;tag&quot;:&quot;Door.Open&quot;,&quot;v&quot;:1}</text>
+<text x="42" y="294" font-size="12" fill="#9fc1ea" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">{&quot;t&quot;:12.4,&quot;tag&quot;:&quot;Door.IsClosed&quot;,&quot;v&quot;:0}</text>
+<text x="42" y="312" font-size="12" fill="#9fc1ea" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">{&quot;t&quot;:12.5,&quot;tag&quot;:&quot;AirLock.Pressure&quot;,&quot;v&quot;:760}</text>
+<text x="42" y="330" font-size="12" fill="#9fc1ea" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">…</text>
+<rect x="24" y="356" width="500" height="54" rx="4" fill="#1c2027" stroke="#4a5362"/><rect x="24" y="356" width="6" height="54" fill="#3b4557"/>
+<text x="42" y="376" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Last line: end of the recording</text>
+<text x="42" y="398" font-size="12" fill="#9fc1ea" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">{&quot;t&quot;:1214.18,&quot;v&quot;:0}</text>
+<rect x="600" y="64" width="376" height="126" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M600,94 V70 a6,6 0 0 1 6,-6 H970 a6,6 0 0 1 6,6 V94 Z" fill="#2563c9"/>
+<text x="610" y="84" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Header</text>
+<text x="610" y="113" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">format</text>
+<text x="653.4" y="113" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="966" y="113" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">&quot;vacuum-io-log&quot;</text>
+<text x="610" y="135" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">logVersion</text>
+<text x="681.0" y="135" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="966" y="135" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">1</text>
+<text x="610" y="157" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">startedUtc</text>
+<text x="966" y="157" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">date and time, UTC</text>
+<text x="610" y="179" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">system</text>
+<text x="653.4" y="179" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="966" y="179" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">System, complete copy</text>
+<rect x="600" y="234" width="376" height="104" rx="6" fill="#1c2027" stroke="#4a5362"/>
+<path d="M600,264 V240 a6,6 0 0 1 6,-6 H970 a6,6 0 0 1 6,6 V264 Z" fill="#7a5414"/>
+<text x="610" y="254" font-size="14" fill="#fff" text-anchor="start" font-weight="600" font-family="Segoe UI,Helvetica,Arial,sans-serif">Entry</text>
+<text x="610" y="283" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">t</text>
+<text x="618.9" y="283" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="966" y="283" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">seconds from the start</text>
+<text x="610" y="305" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">tag</text>
+<text x="966" y="305" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">IO tag; absent on the last line</text>
+<text x="610" y="327" font-size="12.5" fill="#e6e9ee" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,monospace">v</text>
+<text x="618.9" y="327" font-size="14" fill="#ff7b7b" text-anchor="start" font-weight="700" font-family="Segoe UI,Helvetica,Arial,sans-serif">*</text>
+<text x="966" y="327" font-size="11.5" fill="#9ba5b4" text-anchor="end" font-weight="400" font-family="Segoe UI,Helvetica,Arial,sans-serif">value; bits are 0 or 1</text>
+</svg>
