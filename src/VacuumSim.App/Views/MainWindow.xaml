@@ -1,0 +1,108 @@
+<Window x:Class="VacuumSim.App.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:sys="clr-namespace:System;assembly=System.Runtime"
+        xmlns:v="clr-namespace:VacuumSim.App.Views"
+        Title="{Binding Title, StringFormat={}{0} – Vacuum Simulator}" Width="1320" Height="960" MinWidth="820" MinHeight="480"
+        Background="{StaticResource Canvas.Bg}" Foreground="{StaticResource Text}" FontFamily="Segoe UI" FontSize="13"
+        WindowStartupLocation="CenterScreen">
+    <Window.Resources><BooleanToVisibilityConverter x:Key="Vis"/></Window.Resources>
+    <Window.InputBindings>
+        <KeyBinding Gesture="Ctrl+O" Command="{Binding OpenCommand}"/>
+        <KeyBinding Gesture="Ctrl+S" Command="{Binding SaveCommand}"/>
+        <KeyBinding Gesture="Ctrl+Shift+S" Command="{Binding SaveAsCommand}"/>
+        <KeyBinding Gesture="Ctrl+L" Command="{Binding OpenLogCommand}"/>
+        <KeyBinding Gesture="F5" Command="{Binding StartCommand}"/>
+        <KeyBinding Gesture="Shift+F5" Command="{Binding StopCommand}"/>
+    </Window.InputBindings>
+    <Grid>
+        <DockPanel>
+            <Border DockPanel.Dock="Top" Background="{StaticResource Panel.Bg}" BorderBrush="{StaticResource Line}" BorderThickness="0,0,0,1" Padding="8,7">
+                <DockPanel>
+                    <Button DockPanel.Dock="Left" Style="{StaticResource Flat}" Command="{Binding ToggleMenuCommand}" Padding="9,8" ToolTip="Menu" AutomationProperties.Name="Menu">
+                        <Path Data="M0,1 H18 M0,7 H18 M0,13 H18" Stroke="{StaticResource Text}" StrokeThickness="2"/>
+                    </Button>
+                    <TextBlock DockPanel.Dock="Left" Text="{Binding Title}" FontSize="15" FontWeight="SemiBold" VerticalAlignment="Center" Margin="10,0,12,0"/>
+                    <Border DockPanel.Dock="Left" CornerRadius="3" Padding="8,3" VerticalAlignment="Center">
+                        <Border.Style>
+                            <Style TargetType="Border">
+                                <Setter Property="Background" Value="{StaticResource Raised.Bg}"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding IsSimulating}" Value="True"><Setter Property="Background" Value="#1F5B41"/></DataTrigger>
+                                    <DataTrigger Binding="{Binding IsPlayback}" Value="True"><Setter Property="Background" Value="#5A4218"/></DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Border.Style>
+                        <TextBlock Text="{Binding ModeText}" FontSize="11" FontWeight="SemiBold"/>
+                    </Border>
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" HorizontalAlignment="Right">
+                        <TextBlock Text="{Binding TimeText}" FontFamily="Consolas" FontSize="15" VerticalAlignment="Center" Margin="0,0,14,0"/>
+                        <ListBox Style="{StaticResource Segments}" ItemsSource="{Binding Speeds}" SelectedItem="{Binding Speed}" ItemStringFormat="{}{0}x" Margin="0,0,10,0" VerticalAlignment="Center" AutomationProperties.Name="Speed"/>
+                        <Button Content="Start" Style="{StaticResource Primary}" Command="{Binding StartCommand}" Visibility="{Binding IsConfiguring, Converter={StaticResource Vis}}" MinWidth="84" ToolTip="Start the simulation (F5)"/>
+                        <StackPanel Orientation="Horizontal">
+                            <StackPanel.Style>
+                                <Style TargetType="StackPanel">
+                                    <Style.Triggers><DataTrigger Binding="{Binding IsConfiguring}" Value="True"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers>
+                                </Style>
+                            </StackPanel.Style>
+                            <Button Content="{Binding PlayPauseText}" Command="{Binding PlayPauseCommand}" MinWidth="78"/>
+                            <Button Content="Stop" Command="{Binding StopCommand}" MinWidth="70" Margin="8,0,0,0" ToolTip="Return to configuration (Shift+F5)"/>
+                        </StackPanel>
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+
+            <Border DockPanel.Dock="Bottom" Background="{StaticResource Panel.Bg}" BorderBrush="{StaticResource Line}" BorderThickness="0,1,0,0" Padding="12,4">
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                        <Button Style="{StaticResource Flat}" Content="−" Padding="8,0" MinHeight="22" Command="{Binding ZoomByCommand}" AutomationProperties.Name="Zoom out">
+                            <Button.CommandParameter><sys:Double>0.8</sys:Double></Button.CommandParameter>
+                        </Button>
+                        <Button Style="{StaticResource Flat}" Content="{Binding Zoom}" ContentStringFormat="P0" Padding="4,0" MinHeight="22" MinWidth="52" Command="{Binding ResetZoomCommand}" ToolTip="Reset zoom"/>
+                        <Button Style="{StaticResource Flat}" Content="+" Padding="8,0" MinHeight="22" Command="{Binding ZoomByCommand}" AutomationProperties.Name="Zoom in">
+                            <Button.CommandParameter><sys:Double>1.25</sys:Double></Button.CommandParameter>
+                        </Button>
+                    </StackPanel>
+                    <TextBlock Text="{Binding Status}" Foreground="{StaticResource Text.Dim}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" ToolTip="{Binding Status}"/>
+                </DockPanel>
+            </Border>
+
+            <Border DockPanel.Dock="Bottom" Background="{StaticResource Panel.Bg}" BorderBrush="{StaticResource Line}" BorderThickness="0,1,0,0" Padding="12,8" Visibility="{Binding IsPlayback, Converter={StaticResource Vis}}">
+                <DockPanel>
+                    <Button DockPanel.Dock="Right" Content="Continue live from here" Command="{Binding ContinueLiveCommand}" Margin="12,0,0,0" ToolTip="Take over with a simulation that starts in this state"/>
+                    <CheckBox DockPanel.Dock="Right" Content="Compare with simulation" IsChecked="{Binding IsComparing}" Margin="16,0,0,0" VerticalAlignment="Center" ToolTip="Simulate from this moment using the recorded commands and show both pressures"/>
+                    <Slider Maximum="{Binding Duration}" Value="{Binding Position}" IsMoveToPointEnabled="True" SmallChange="0.1" LargeChange="5" VerticalAlignment="Center" AutomationProperties.Name="Playback position"/>
+                </DockPanel>
+            </Border>
+
+            <ScrollViewer x:Name="Scroller" HorizontalScrollBarVisibility="Visible" VerticalScrollBarVisibility="Visible" PreviewMouseWheel="OnWheel" Focusable="False">
+                <v:SystemCanvas DataContext="{Binding Canvas}">
+                    <v:SystemCanvas.LayoutTransform>
+                        <ScaleTransform ScaleX="{Binding DataContext.Zoom, RelativeSource={RelativeSource AncestorType=Window}}" ScaleY="{Binding DataContext.Zoom, RelativeSource={RelativeSource AncestorType=Window}}"/>
+                    </v:SystemCanvas.LayoutTransform>
+                </v:SystemCanvas>
+            </ScrollViewer>
+        </DockPanel>
+
+        <!-- Hamburger drawer -->
+        <Grid Visibility="{Binding IsMenuOpen, Converter={StaticResource Vis}}">
+            <Border Background="#80000000" MouseDown="OnDismissMenu"/>
+            <Border Width="280" HorizontalAlignment="Left" Background="{StaticResource Panel.Bg}" BorderBrush="{StaticResource Line}" BorderThickness="0,0,1,0">
+                <StackPanel Margin="8,7">
+                    <Button Style="{StaticResource Flat}" Command="{Binding ToggleMenuCommand}" Padding="9,8" HorizontalAlignment="Left" AutomationProperties.Name="Close menu">
+                        <Path Data="M0,1 H18 M0,7 H18 M0,13 H18" Stroke="{StaticResource Text}" StrokeThickness="2"/>
+                    </Button>
+                    <Separator Margin="0,8" Background="{StaticResource Line}"/>
+                    <Button Style="{StaticResource MenuEntry}" Content="Open system…" Command="{Binding OpenCommand}"/>
+                    <Button Style="{StaticResource MenuEntry}" Content="Save" Command="{Binding SaveCommand}"/>
+                    <Button Style="{StaticResource MenuEntry}" Content="Save as…" Command="{Binding SaveAsCommand}"/>
+                    <Separator Margin="0,8" Background="{StaticResource Line}"/>
+                    <Button Style="{StaticResource MenuEntry}" Content="System settings…" Command="{Binding EditSystemCommand}"/>
+                    <Button Style="{StaticResource MenuEntry}" Content="Play back IO log…" Command="{Binding OpenLogCommand}"/>
+                    <Separator Margin="0,8" Background="{StaticResource Line}"/>
+                    <Button Style="{StaticResource MenuEntry}" Content="Exit" Click="OnExit"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
